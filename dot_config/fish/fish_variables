@@ -1,5 +1,7 @@
 # This file contains fish universal variable definitions.
 # VERSION: 3.0
+SETUVAR --export SSH_AGENT_PID:64424
+SETUVAR --export SSH_AUTH_SOCK:/home/r4j1th/\x2essh/agent/s\x2ep5t1gY1Q6a\x2eagent\x2ecDxODgLVrb
 SETUVAR ZO_CMD:zo
 SETUVAR Z_CMD:z
 SETUVAR Z_DATA:/home/r4j1th/\x2elocal/share/z/data
