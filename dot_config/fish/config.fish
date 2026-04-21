@@ -24,3 +24,7 @@ set -U fish_color_error fb4934
 # Starship
 starship init fish | source
 
+if status is-interactive
+    keychain --eval --agents ssh id_ed25519 | source
+end
+
