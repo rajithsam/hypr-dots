@@ -1,0 +1,13 @@
+# Centralized Theme Colors - Shell Format (fluid-glass)
+export bg="#0F172A"
+export fg="#F8FAFC"
+export red="#EF4444"
+export green="#10B981"
+export yellow="#F59E0B"
+export blue="#0EA5E9"
+export purple="#8B5CF6"
+export aqua="#06B6D4"
+export gray="#475569"
+export orange="#F87171"
+export shadow="#000000"
+export bg_s="#0F172A"

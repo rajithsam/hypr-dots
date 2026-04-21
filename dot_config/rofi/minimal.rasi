@@ -1,0 +1,99 @@
+/**
+ * Minimal Rofi Theme
+ */
+
+@import "~/.config/theme/colors.rasi"
+
+configuration {
+    font: "JetBrainsMono Nerd Font 10";
+    show-icons: true;
+    display-drun: "󰣆";
+    display-run: "󱓞";
+    display-window: "󱂬";
+    display-combi: "󰕘";
+    drun-display-format: "{name}";
+    window-format: "{w} · {c} · {t}";
+}
+
+window {
+    transparency: "real";
+    background-color: @background;
+    text-color: @foreground;
+    border: 1px;
+    border-color: @border-color;
+    border-radius: 12px;
+    width: 400px;
+    anchor: center;
+    x-offset: 0;
+    y-offset: 0;
+}
+
+mainbox {
+    background-color: transparent;
+    children: [ inputbar, listview ];
+    spacing: 0px;
+    padding: 0px;
+}
+
+inputbar {
+    spacing: 0px;
+    padding: 15px;
+    background-color: transparent;
+    text-color: @foreground;
+    children: [ prompt, entry ];
+}
+
+prompt {
+    spacing: 0px;
+    background-color: transparent;
+    text-color: @blue;
+    padding: 0px 10px 0px 0px;
+}
+
+entry {
+    spacing: 0px;
+    background-color: transparent;
+    text-color: @foreground;
+    placeholder: "Search...";
+    placeholder-color: @gray;
+}
+
+listview {
+    columns: 1;
+    lines: 6;
+    fixed-height: false;
+    cycle: true;
+    dynamic: true;
+    scrollbar: false;
+    layout: vertical;
+    reverse: false;
+    spacing: 0px;
+    margin: 0px;
+    padding: 0px 0px 15px 0px;
+    background-color: transparent;
+}
+
+element {
+    spacing: 12px;
+    margin: 0px 15px;
+    padding: 8px;
+    border-radius: 8px;
+    background-color: transparent;
+    text-color: @foreground;
+}
+
+element selected {
+    background-color: @selected-normal-background;
+    text-color: @selected-normal-foreground;
+}
+
+element-icon {
+    size: 24px;
+    background-color: transparent;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+    vertical-align: 0.5;
+}

@@ -1,0 +1,26 @@
+/* Centralized Theme Colors - CSS Format (catppuccin-dark) */
+@define-color bg #010101;
+@define-color fg #cdd6f4;
+@define-color red #f38ba8;
+@define-color green #a6e3a1;
+@define-color yellow #f9e2af;
+@define-color blue #89b4fa;
+@define-color purple #f5c2e7;
+@define-color aqua #94e2d5;
+@define-color gray #585b70;
+@define-color orange #fab387;
+@define-color shadow #000000;
+@define-color bg_s #010101;
+@define-color bg0 @bg;
+@define-color bg1 @bg_s;
+@define-color bg2 @bg_s;
+@define-color fg0 @fg;
+@define-color fg1 @fg;
+
+/* Functional Aliases */
+@define-color primary @blue;
+@define-color secondary @aqua;
+@define-color accent @purple;
+@define-color critical @red;
+@define-color warning @yellow;
+@define-color success @green;

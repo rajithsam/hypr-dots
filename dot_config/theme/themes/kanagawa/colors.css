@@ -1,0 +1,27 @@
+/* Centralized Theme Colors - CSS Format (Kanagawa Dragon) */
+@define-color bg #181616;
+@define-color bg_s #0d0c0c;
+@define-color fg #c5c9c5;
+@define-color blue #658594;
+@define-color aqua #8a9a7b;
+@define-color red #c4746e;
+@define-color orange #b6927b;
+@define-color yellow #c4b28a;
+@define-color green #87a987;
+@define-color purple #938aa9;
+@define-color gray #54546d;
+@define-color shadow #000000;
+
+@define-color bg0 @bg;
+@define-color bg1 @bg_s;
+@define-color bg2 #1f1f28;
+@define-color fg0 #dcd7ba;
+@define-color fg1 @fg;
+
+/* Functional Aliases */
+@define-color primary @blue;
+@define-color secondary @aqua;
+@define-color accent @purple;
+@define-color critical @red;
+@define-color warning @yellow;
+@define-color success @green;

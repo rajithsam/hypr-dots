@@ -1,0 +1,13 @@
+# Centralized Theme Colors - Shell Format (one-dark-pro)
+export bg="#1e2229"
+export fg="#abb2bf"
+export red="#e06c75"
+export green="#98c379"
+export yellow="#e5c07b"
+export blue="#61afef"
+export purple="#c678dd"
+export aqua="#56b6c2"
+export gray="#5c6370"
+export orange="#d19a66"
+export shadow="#000000"
+export bg_s="#1e2229"

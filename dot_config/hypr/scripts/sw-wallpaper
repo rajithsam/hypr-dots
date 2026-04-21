@@ -1,0 +1,6 @@
+#!/usr/bin/env fish
+# Get a random wallpaper from your folder
+set wall (ls ~/Pictures/Wallpapers/*.{png,jpg,jpeg} | shuf -n 1)
+
+# Apply it with a smooth transition (using the 'grow' effect you might like)
+awww img $wall --transition-type grow --transition-fps 60 --transition-duration 1

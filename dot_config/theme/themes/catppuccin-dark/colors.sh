@@ -1,0 +1,13 @@
+# Centralized Theme Colors - Shell Format (catppuccin-dark)
+export bg="#010101"
+export fg="#cdd6f4"
+export red="#f38ba8"
+export green="#a6e3a1"
+export yellow="#f9e2af"
+export blue="#89b4fa"
+export purple="#f5c2e7"
+export aqua="#94e2d5"
+export gray="#585b70"
+export orange="#fab387"
+export shadow="#000000"
+export bg_s="#010101"

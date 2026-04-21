@@ -1,0 +1,13 @@
+# Centralized Theme Colors - Shell Format (Nord)
+export bg="#2e3440"
+export bg_s="#3b4252"
+export fg="#eceff4"
+export blue="#81a1c1"
+export aqua="#88c0d0"
+export red="#bf616a"
+export orange="#d08770"
+export yellow="#ebcb8b"
+export green="#a3be8c"
+export purple="#b48ead"
+export gray="#4c566a"
+export shadow="#000000"

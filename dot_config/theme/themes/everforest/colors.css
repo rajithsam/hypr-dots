@@ -1,0 +1,27 @@
+/* Centralized Theme Colors - CSS Format (Everforest) */
+@define-color bg #2d353b;
+@define-color bg_s #232a2e;
+@define-color fg #d3c6aa;
+@define-color blue #7fbbb3;
+@define-color aqua #83c092;
+@define-color red #e67e80;
+@define-color orange #e69875;
+@define-color yellow #dbbc7f;
+@define-color green #a7c080;
+@define-color purple #d699b6;
+@define-color gray #859289;
+@define-color shadow #000000;
+
+@define-color bg0 @bg;
+@define-color bg1 @bg_s;
+@define-color bg2 #343f44;
+@define-color fg0 #d3c6aa;
+@define-color fg1 @fg;
+
+/* Functional Aliases */
+@define-color primary @blue;
+@define-color secondary @aqua;
+@define-color accent @purple;
+@define-color critical @red;
+@define-color warning @yellow;
+@define-color success @green;

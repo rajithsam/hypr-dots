@@ -1,0 +1,13 @@
+# Centralized Theme Colors - Shell Format (monochrome)
+export bg="#282828"
+export fg="#d4d4d4"
+export red="#d4d4d4"
+export green="#d4d4d4"
+export yellow="#d4d4d4"
+export blue="#d4d4d4"
+export purple="#d4d4d4"
+export aqua="#d4d4d4"
+export gray="#767676"
+export orange="#ffffff"
+export shadow="#000000"
+export bg_s="#282828"

@@ -1,0 +1,39 @@
+/* Centralized Theme Colors - Rofi Format (Tokyo Night) */
+* {
+    bg0: #24283b;
+    bg1: #1a1b26;
+    fg0: #c0caf5;
+    blue: #7aa2f7;
+    aqua: #7dcfff;
+    red: #f7768e;
+    orange: #ff9e64;
+    yellow: #e0af68;
+    green: #9ece6a;
+    purple: #bb9af7;
+    gray: #565f89;
+    shadow: #000000;
+
+    /* Standard Rofi Variable Overrides */
+    background: @bg0;
+    background-color: @bg0;
+    foreground: @fg0;
+    border-color: @gray;
+    separatorcolor: @border-color;
+    
+    normal-background: @bg0;
+    normal-foreground: @fg0;
+    alternate-normal-background: @bg1;
+    alternate-normal-foreground: @fg0;
+    selected-normal-background: @blue;
+    selected-normal-foreground: @bg1;
+
+    active-background: @yellow;
+    active-foreground: @bg1;
+    selected-active-background: @aqua;
+    selected-active-foreground: @bg1;
+
+    urgent-background: @red;
+    urgent-foreground: @bg1;
+    selected-urgent-background: @orange;
+    selected-urgent-foreground: @bg1;
+}

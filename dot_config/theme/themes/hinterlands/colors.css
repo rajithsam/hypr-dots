@@ -1,0 +1,26 @@
+/* Centralized Theme Colors - CSS Format (hinterlands) */
+@define-color bg #222222;
+@define-color fg #ffffff;
+@define-color red #7c7c7c;
+@define-color green #8b8b8b;
+@define-color yellow #a0a0a0;
+@define-color blue #686868;
+@define-color purple #747474;
+@define-color aqua #868686;
+@define-color gray #525252;
+@define-color orange #7c7c7c;
+@define-color shadow #000000;
+@define-color bg_s #222222;
+@define-color bg0 @bg;
+@define-color bg1 @bg_s;
+@define-color bg2 @bg_s;
+@define-color fg0 @fg;
+@define-color fg1 @fg;
+
+/* Functional Aliases */
+@define-color primary @blue;
+@define-color secondary @aqua;
+@define-color accent @purple;
+@define-color critical @red;
+@define-color warning @yellow;
+@define-color success @green;

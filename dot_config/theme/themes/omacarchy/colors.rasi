@@ -1,0 +1,36 @@
+/* Centralized Theme Colors - Rofi Format (omacarchy) */
+* {
+    bg0: #000000;
+    bg1: #000000;
+    fg0: #EBEBEB;
+    blue: #707070;
+    aqua: #9A9A9A;
+    red: #4A4A4A;
+    orange: #555555;
+    yellow: #626262;
+    green: #585858;
+    purple: #8A8A8A;
+    gray: #2C2C2E;
+    shadow: #000000;
+
+    /* Standard Rofi Variable Overrides */
+    background: @bg0;
+    background-color: @bg0;
+    foreground: @fg0;
+    border-color: @gray;
+    separatorcolor: @border-color;
+    normal-background: @bg0;
+    normal-foreground: @fg0;
+    alternate-normal-background: @bg1;
+    alternate-normal-foreground: @fg0;
+    selected-normal-background: @blue;
+    selected-normal-foreground: @bg1;
+    active-background: @yellow;
+    active-foreground: @bg1;
+    selected-active-background: @aqua;
+    selected-active-foreground: @bg1;
+    urgent-background: @red;
+    urgent-foreground: @fg0;
+    selected-urgent-background: @orange;
+    selected-urgent-foreground: @bg1;
+}

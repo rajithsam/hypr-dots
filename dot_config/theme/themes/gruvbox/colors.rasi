@@ -1,0 +1,39 @@
+/* Centralized Theme Colors - Rofi Format (Gruvbox Dark) */
+* {
+    bg0: #282828;
+    bg1: #32302f;
+    fg0: #ebdbb2;
+    blue: #458588;
+    aqua: #689d6a;
+    red: #cc241d;
+    orange: #d65d0e;
+    yellow: #d79921;
+    green: #98971a;
+    purple: #b16286;
+    gray: #a89984;
+    shadow: #000000;
+
+    /* Standard Rofi Variable Overrides */
+    background: @bg0;
+    background-color: @bg0;
+    foreground: @fg0;
+    border-color: @gray;
+    separatorcolor: @border-color;
+    
+    normal-background: @bg0;
+    normal-foreground: @fg0;
+    alternate-normal-background: @bg1;
+    alternate-normal-foreground: @fg0;
+    selected-normal-background: @blue;
+    selected-normal-foreground: @bg0;
+
+    active-background: @yellow;
+    active-foreground: @bg0;
+    selected-active-background: @aqua;
+    selected-active-foreground: @bg0;
+
+    urgent-background: @red;
+    urgent-foreground: @fg0;
+    selected-urgent-background: @orange;
+    selected-urgent-foreground: @bg0;
+}

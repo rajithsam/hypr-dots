@@ -1,0 +1,13 @@
+# Centralized Theme Colors - Shell Format (Catppuccin Mocha)
+export bg="#1e1e2e"
+export bg_s="#181825"
+export fg="#cdd6f4"
+export blue="#89b4fa"
+export aqua="#94e2d5"
+export red="#f38ba8"
+export orange="#fab387"
+export yellow="#f9e2af"
+export green="#a6e3a1"
+export purple="#cba6f7"
+export gray="#585b70"
+export shadow="#000000"

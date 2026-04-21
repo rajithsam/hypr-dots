@@ -1,0 +1,39 @@
+/* Centralized Theme Colors - Rofi Format (Nord) */
+* {
+    bg0: #2e3440;
+    bg1: #3b4252;
+    fg0: #eceff4;
+    blue: #81a1c1;
+    aqua: #88c0d0;
+    red: #bf616a;
+    orange: #d08770;
+    yellow: #ebcb8b;
+    green: #a3be8c;
+    purple: #b48ead;
+    gray: #4c566a;
+    shadow: #000000;
+
+    /* Standard Rofi Variable Overrides */
+    background: @bg0;
+    background-color: @bg0;
+    foreground: @fg0;
+    border-color: @gray;
+    separatorcolor: @border-color;
+    
+    normal-background: @bg0;
+    normal-foreground: @fg0;
+    alternate-normal-background: @bg1;
+    alternate-normal-foreground: @fg0;
+    selected-normal-background: @blue;
+    selected-normal-foreground: @bg0;
+
+    active-background: @yellow;
+    active-foreground: @bg0;
+    selected-active-background: @aqua;
+    selected-active-foreground: @bg0;
+
+    urgent-background: @red;
+    urgent-foreground: @fg0;
+    selected-urgent-background: @orange;
+    selected-urgent-foreground: @bg0;
+}

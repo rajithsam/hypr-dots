@@ -1,0 +1,26 @@
+/* Centralized Theme Colors - CSS Format (omacarchy) */
+@define-color bg #000000;
+@define-color fg #EBEBEB;
+@define-color red #4A4A4A;
+@define-color green #585858;
+@define-color yellow #626262;
+@define-color blue #707070;
+@define-color purple #8A8A8A;
+@define-color aqua #9A9A9A;
+@define-color gray #2C2C2E;
+@define-color orange #555555;
+@define-color shadow #000000;
+@define-color bg_s #000000;
+@define-color bg0 @bg;
+@define-color bg1 @bg_s;
+@define-color bg2 @bg_s;
+@define-color fg0 @fg;
+@define-color fg1 @fg;
+
+/* Functional Aliases */
+@define-color primary @blue;
+@define-color secondary @aqua;
+@define-color accent @purple;
+@define-color critical @red;
+@define-color warning @yellow;
+@define-color success @green;

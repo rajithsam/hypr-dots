@@ -1,0 +1,13 @@
+# Centralized Theme Colors - Shell Format (omacarchy)
+export bg="#000000"
+export fg="#EBEBEB"
+export red="#4A4A4A"
+export green="#585858"
+export yellow="#626262"
+export blue="#707070"
+export purple="#8A8A8A"
+export aqua="#9A9A9A"
+export gray="#2C2C2E"
+export orange="#555555"
+export shadow="#000000"
+export bg_s="#000000"

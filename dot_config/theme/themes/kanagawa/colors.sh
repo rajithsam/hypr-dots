@@ -1,0 +1,13 @@
+# Centralized Theme Colors - Shell Format (Kanagawa Dragon)
+export bg="#181616"
+export bg_s="#0d0c0c"
+export fg="#c5c9c5"
+export blue="#658594"
+export aqua="#8a9a7b"
+export red="#c4746e"
+export orange="#b6927b"
+export yellow="#c4b28a"
+export green="#87a987"
+export purple="#938aa9"
+export gray="#54546d"
+export shadow="#000000"

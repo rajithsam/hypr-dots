@@ -1,0 +1,13 @@
+# Centralized Theme Colors - Shell Format (felix)
+export bg="#000000"
+export fg="#e7e9ea"
+export red="#8a8a8a"
+export green="#e7e9ea"
+export yellow="#9e9e9e"
+export blue="#626262"
+export purple="#8a8a8a"
+export aqua="#767676"
+export gray="#626262"
+export orange="#ff8852"
+export shadow="#000000"
+export bg_s="#000000"

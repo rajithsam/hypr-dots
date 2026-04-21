@@ -1,0 +1,13 @@
+# Centralized Theme Colors - Shell Format (Everforest)
+export bg="#2d353b"
+export bg_s="#232a2e"
+export fg="#d3c6aa"
+export blue="#7fbbb3"
+export aqua="#83c092"
+export red="#e67e80"
+export orange="#e69875"
+export yellow="#dbbc7f"
+export green="#a7c080"
+export purple="#d699b6"
+export gray="#859289"
+export shadow="#000000"

@@ -1,0 +1,39 @@
+/* Centralized Theme Colors - Rofi Format (Kanagawa Dragon) */
+* {
+    bg0: #181616;
+    bg1: #0d0c0c;
+    fg0: #c5c9c5;
+    blue: #658594;
+    aqua: #8a9a7b;
+    red: #c4746e;
+    orange: #b6927b;
+    yellow: #c4b28a;
+    green: #87a987;
+    purple: #938aa9;
+    gray: #54546d;
+    shadow: #000000;
+
+    /* Standard Rofi Variable Overrides */
+    background: @bg0;
+    background-color: @bg0;
+    foreground: @fg0;
+    border-color: @gray;
+    separatorcolor: @border-color;
+    
+    normal-background: @bg0;
+    normal-foreground: @fg0;
+    alternate-normal-background: @bg1;
+    alternate-normal-foreground: @fg0;
+    selected-normal-background: @blue;
+    selected-normal-foreground: @bg0;
+
+    active-background: @yellow;
+    active-foreground: @bg0;
+    selected-active-background: @aqua;
+    selected-active-foreground: @bg0;
+
+    urgent-background: @red;
+    urgent-foreground: @fg0;
+    selected-urgent-background: @orange;
+    selected-urgent-foreground: @bg0;
+}

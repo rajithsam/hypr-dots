@@ -1,0 +1,27 @@
+/* Centralized Theme Colors - CSS Format (Tokyo Night) */
+@define-color bg #24283b;
+@define-color bg_s #1a1b26;
+@define-color fg #c0caf5;
+@define-color blue #7aa2f7;
+@define-color aqua #7dcfff;
+@define-color red #f7768e;
+@define-color orange #ff9e64;
+@define-color yellow #e0af68;
+@define-color green #9ece6a;
+@define-color purple #bb9af7;
+@define-color gray #565f89;
+@define-color shadow #000000;
+
+@define-color bg0 @bg;
+@define-color bg1 @bg_s;
+@define-color bg2 #292e42;
+@define-color fg0 #a9b1d6;
+@define-color fg1 @fg;
+
+/* Functional Aliases */
+@define-color primary @blue;
+@define-color secondary @aqua;
+@define-color accent @purple;
+@define-color critical @red;
+@define-color warning @yellow;
+@define-color success @green;

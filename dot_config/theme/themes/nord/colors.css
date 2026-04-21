@@ -1,0 +1,27 @@
+/* Centralized Theme Colors - CSS Format (Nord) */
+@define-color bg #2e3440;
+@define-color bg_s #3b4252;
+@define-color fg #eceff4;
+@define-color blue #81a1c1;
+@define-color aqua #88c0d0;
+@define-color red #bf616a;
+@define-color orange #d08770;
+@define-color yellow #ebcb8b;
+@define-color green #a3be8c;
+@define-color purple #b48ead;
+@define-color gray #4c566a;
+@define-color shadow #000000;
+
+@define-color bg0 @bg;
+@define-color bg1 @bg_s;
+@define-color bg2 #434c5e;
+@define-color fg0 #d8dee9;
+@define-color fg1 @fg;
+
+/* Functional Aliases */
+@define-color primary @blue;
+@define-color secondary @aqua;
+@define-color accent @purple;
+@define-color critical @red;
+@define-color warning @yellow;
+@define-color success @green;

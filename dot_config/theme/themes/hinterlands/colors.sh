@@ -1,0 +1,13 @@
+# Centralized Theme Colors - Shell Format (hinterlands)
+export bg="#222222"
+export fg="#ffffff"
+export red="#7c7c7c"
+export green="#8b8b8b"
+export yellow="#a0a0a0"
+export blue="#686868"
+export purple="#747474"
+export aqua="#868686"
+export gray="#525252"
+export orange="#7c7c7c"
+export shadow="#000000"
+export bg_s="#222222"

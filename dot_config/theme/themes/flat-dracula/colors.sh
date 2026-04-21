@@ -1,0 +1,13 @@
+# Centralized Theme Colors - Shell Format (flat-dracula)
+export bg="#1e1f29"
+export fg="#f8f8f2"
+export red="#ff5555"
+export green="#50fa7b"
+export yellow="#f1fa8c"
+export blue="#bd93f9"
+export purple="#ff79c6"
+export aqua="#8be9fd"
+export gray="#6272a4"
+export orange="#ffb86c"
+export shadow="#000000"
+export bg_s="#1e1f29"

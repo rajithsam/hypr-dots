@@ -1,0 +1,13 @@
+# Centralized Theme Colors - Shell Format (Tokyo Night)
+export bg="#24283b"
+export bg_s="#1a1b26"
+export fg="#c0caf5"
+export blue="#7aa2f7"
+export aqua="#7dcfff"
+export red="#f7768e"
+export orange="#ff9e64"
+export yellow="#e0af68"
+export green="#9ece6a"
+export purple="#bb9af7"
+export gray="#565f89"
+export shadow="#000000"

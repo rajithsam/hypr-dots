@@ -1,0 +1,26 @@
+/* Centralized Theme Colors - CSS Format (felix) */
+@define-color bg #000000;
+@define-color fg #e7e9ea;
+@define-color red #8a8a8a;
+@define-color green #e7e9ea;
+@define-color yellow #9e9e9e;
+@define-color blue #626262;
+@define-color purple #8a8a8a;
+@define-color aqua #767676;
+@define-color gray #626262;
+@define-color orange #ff8852;
+@define-color shadow #000000;
+@define-color bg_s #000000;
+@define-color bg0 @bg;
+@define-color bg1 @bg_s;
+@define-color bg2 @bg_s;
+@define-color fg0 @fg;
+@define-color fg1 @fg;
+
+/* Functional Aliases */
+@define-color primary @blue;
+@define-color secondary @aqua;
+@define-color accent @purple;
+@define-color critical @red;
+@define-color warning @yellow;
+@define-color success @green;

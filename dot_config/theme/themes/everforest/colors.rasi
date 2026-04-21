@@ -1,0 +1,39 @@
+/* Centralized Theme Colors - Rofi Format (Everforest) */
+* {
+    bg0: #2d353b;
+    bg1: #232a2e;
+    fg0: #d3c6aa;
+    blue: #7fbbb3;
+    aqua: #83c092;
+    red: #e67e80;
+    orange: #e69875;
+    yellow: #dbbc7f;
+    green: #a7c080;
+    purple: #d699b6;
+    gray: #859289;
+    shadow: #000000;
+
+    /* Standard Rofi Variable Overrides */
+    background: @bg0;
+    background-color: @bg0;
+    foreground: @fg0;
+    border-color: @gray;
+    separatorcolor: @border-color;
+    
+    normal-background: @bg0;
+    normal-foreground: @fg0;
+    alternate-normal-background: @bg1;
+    alternate-normal-foreground: @fg0;
+    selected-normal-background: @green;
+    selected-normal-foreground: @bg0;
+
+    active-background: @yellow;
+    active-foreground: @bg0;
+    selected-active-background: @aqua;
+    selected-active-foreground: @bg0;
+
+    urgent-background: @red;
+    urgent-foreground: @fg0;
+    selected-urgent-background: @orange;
+    selected-urgent-foreground: @bg0;
+}
