@@ -81,6 +81,7 @@ button:hover {
 #custom-arch,
 #custom-weather,
 #custom-expand,
+#custom-news,
 #window {
     padding: 0 4px;
     color: @fg1;
@@ -193,7 +194,8 @@ label:focus {
 #custom-power:hover,
 #custom-arch:hover,
 #custom-weather:hover,
-#custom-expand:hover {
+#custom-expand:hover,
+#custom-news:hover {
     background-color: @bg1;
     color: @fg0;
 }
@@ -225,6 +227,20 @@ menuitem:hover {
 #custom-transfer {
     color: @yellow;
     padding: 0 8px;
+}
+
+#custom-news {
+    animation: dynamic_color 20s infinite;
+    padding: 0 10px;
+    font-weight: bold;
+}
+
+@keyframes dynamic_color {
+    0% { color: @blue; }
+    25% { color: @aqua; }
+    50% { color: @purple; }
+    75% { color: @yellow; }
+    100% { color: @blue; }
 }
 
 #custom-transfer.transferring {
@@ -275,5 +291,16 @@ menuitem:hover label {
 #backlight-slider highlight {
     border-radius: 3px;
     background-color: @yellow;
+}
+
+tooltip {
+    background: alpha(@bg, 0.9);
+    border: 1px solid @bg2;
+    border-radius: 10px;
+}
+
+tooltip label {
+    color: @fg;
+    padding: 10px;
 }
 
